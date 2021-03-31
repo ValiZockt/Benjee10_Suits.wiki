@@ -1,4 +1,4 @@
-### How to use `ModuleWearableProp`
+## How to use `ModuleWearableProp`
 ModuleWearableProp allows you to attach a part to any bone of the kerbal
 
 Example module configuration ([EMU Headpiece](https://github.com/benjee10/Benjee10_Suits/blob/master/GameData/Benjee10_Suits/Parts/EMU_headpiece.cfg))
@@ -19,7 +19,6 @@ MODULE
 }
 ```
 
-### Module Keys
 | Key & Nodes     | Description                                         |
 | ----------------| --------------------------------------------------- |
 | propType        | Type of the prop - See Prop Type table below        |
