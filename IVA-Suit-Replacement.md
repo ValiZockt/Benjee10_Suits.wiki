@@ -1,5 +1,5 @@
 ## How to use Custom IVA Suits
-The plugin also allows you to define custom IVA suits for use with the Stock Suit switcher introduced in 1.10. For that simply add the `IVA` to your `SUITCOMBO` node containing the path to both the suit texture and normal map.
+The plugin also allows you to define custom IVA suits for use with the Stock Suit switcher introduced in 1.10. For that simply add the `IVA` node to your `SUITCOMBO` node containing the path to both the suit texture and normal map.
 
 Example configuration ([EMU Suit](https://github.com/benjee10/Benjee10_Suits/blob/master/GameData/Benjee10_Suits/Shuttle/Suits.cfg#L3-L19))
 ```
