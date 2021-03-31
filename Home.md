@@ -7,3 +7,5 @@ A set of custom historical-inspired space suits & props for KSP 1.10.0+ by Benje
 - Wearable props utilising the stock inventory system (requires KSP 1.11 or later): ACES helmet with adjustable black sun visor; EMU helmet light (attaches to stock suit helmets)
 
 ### Navigation
+* ModuleWearableProps
+* Custom IVA Suits
